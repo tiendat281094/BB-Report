@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "dateRange": "01/09/2026 → 30/09/2026 · Dữ liệu hóa đơn chi tiết",
+    "badgeLabel": "THÁNG 9 · 2026",
+    "totalBills": 1122,
+    "numDays": 30,
+    "updatedAt": ""
+  },
+  "kpis": [
+    {
+      "label": "Tổng doanh thu",
+      "value": "972.6M",
+      "sub": "972.553.739 đ",
+      "delta": "↓ 13.7% so với T8",
+      "deltaType": "down",
+      "color": "amber"
+    },
+    {
+      "label": "Số hóa đơn",
+      "value": "1.122",
+      "sub": "hóa đơn trong tháng",
+      "delta": "↓ 167 so với T8",
+      "deltaType": "down",
+      "color": "teal"
+    },
+    {
+      "label": "Trung bình hóa đơn",
+      "value": "867K",
+      "sub": "đồng/hóa đơn",
+      "delta": "↓ 8K so với T8 (874K)",
+      "deltaType": "down",
+      "color": "rose"
+    },
+    {
+      "label": "Lượt khách",
+      "value": "2.594",
+      "sub": "khách trong tháng",
+      "delta": "↓ 537 so với T8",
+      "deltaType": "down",
+      "color": "blue"
+    },
+    {
+      "label": "Chi tiêu / khách",
+      "value": "375K",
+      "sub": "chi tiêu bình quân/người",
+      "delta": "↑ 15K so với T8 (360K)",
+      "deltaType": "up",
+      "color": "ink"
+    },
+    {
+      "label": "Tỷ lệ dùng Voucher",
+      "value": "45.1%",
+      "sub": "506 lượt dùng",
+      "delta": "↑ 3.5 đpt so với T8 (41.6%)",
+      "deltaType": "up",
+      "color": "amber"
+    }
+  ],
+  "daily": [
+    {
+      "d": "01/09",
+      "w": "T3",
+      "r": 49914400
+    },
+    {
+      "d": "02/09",
+      "w": "T4",
+      "r": 58711200
+    },
+    {
+      "d": "03/09",
+      "w": "T5",
+      "r": 30761800
+    },
+    {
+      "d": "04/09",
+      "w": "T6",
+      "r": 36140920
+    },
+    {
+      "d": "05/09",
+      "w": "T7",
+      "r": 42021030
+    },
+    {
+      "d": "06/09",
+      "w": "CN",
+      "r": 43918850
+    },
+    {
+      "d": "07/09",
+      "w": "T2",
+      "r": 19856964
+    },
+    {
+      "d": "08/09",
+      "w": "T3",
+      "r": 39463840
+    },
+    {
+      "d": "09/09",
+      "w": "T4",
+      "r": 33005784
+    },
+    {
+      "d": "10/09",
+      "w": "T5",
+      "r": 27259680
+    },
+    {
+      "d": "11/09",
+      "w": "T6",
+      "r": 43221240
+    },
+    {
+      "d": "12/09",
+      "w": "T7",
+      "r": 40717600
+    },
+    {
+      "d": "13/09",
+      "w": "CN",
+      "r": 41271100
+    },
+    {
+      "d": "14/09",
+      "w": "T2",
+      "r": 21388420
+    },
+    {
+      "d": "15/09",
+      "w": "T3",
+      "r": 33384000
+    },
+    {
+      "d": "16/09",
+      "w": "T4",
+      "r": 30120040
+    },
+    {
+      "d": "17/09",
+      "w": "T5",
+      "r": 26587600
+    },
+    {
+      "d": "18/09",
+      "w": "T6",
+      "r": 24760000
+    },
+    {
+      "d": "19/09",
+      "w": "T7",
+      "r": 42140020
+    },
+    {
+      "d": "20/09",
+      "w": "CN",
+      "r": 45211140
+    },
+    {
+      "d": "21/09",
+      "w": "T2",
+      "r": 9670800
+    },
+    {
+      "d": "22/09",
+      "w": "T3",
+      "r": 26854400
+    },
+    {
+      "d": "23/09",
+      "w": "T4",
+      "r": 25421400
+    },
+    {
+      "d": "24/09",
+      "w": "T5",
+      "r": 24003370
+    },
+    {
+      "d": "25/09",
+      "w": "T6",
+      "r": 29501461
+    },
+    {
+      "d": "26/09",
+      "w": "T7",
+      "r": 39777200
+    },
+    {
+      "d": "27/09",
+      "w": "CN",
+      "r": 29818540
+    },
+    {
+      "d": "28/09",
+      "w": "T2",
+      "r": 18901820
+    },
+    {
+      "d": "29/09",
+      "w": "T3",
+      "r": 19904600
+    },
+    {
+      "d": "30/09",
+      "w": "T4",
+      "r": 18844520
+    }
+  ],
+  "weekly": {
+    "labels": [
+      "Tuần 36\n(01/09-06/09)",
+      "Tuần 37\n(07/09-13/09)",
+      "Tuần 38\n(14/09-20/09)",
+      "Tuần 39\n(21/09-27/09)",
+      "Tuần 40\n(28/09-30/09)"
+    ],
+    "values": [
+      261468200,
+      244796208,
+      223591220,
+      185047171,
+      57650940
+    ]
+  },
+  "billDist": {
+    "labels": [
+      "<300k",
+      "300–500k",
+      "500–800k",
+      "800k–1.2M",
+      "1.2–2M",
+      ">2M"
+    ],
+    "values": [
+      113,
+      157,
+      296,
+      362,
+      152,
+      42
+    ]
+  },
+  "billDistNote": "Nhóm trung tâm 500k–1.2M vẫn chiếm phần lớn dù tổng số hóa đơn giảm",
+  "pttt": {
+    "labels": [
+      "Chuyển khoản",
+      "Thẻ/ATM",
+      "Tiền mặt",
+      "GR-PAY (Grab)",
+      "GrabFood"
+    ],
+    "values": [
+      40.1,
+      35.6,
+      14.2,
+      9.9,
+      0.2
+    ]
+  },
+  "dowCA": [
+    {
+      "d": "T2",
+      "am": 28550964,
+      "pm": 41267040,
+      "amAvg": 793082,
+      "pmAvg": 778623
+    },
+    {
+      "d": "T3",
+      "am": 57870300,
+      "pm": 111650940,
+      "amAvg": 815075,
+      "pmAvg": 996883
+    },
+    {
+      "d": "T4",
+      "am": 49294740,
+      "pm": 116808204,
+      "amAvg": 735742,
+      "pmAvg": 973402
+    },
+    {
+      "d": "T5",
+      "am": 36296290,
+      "pm": 72316160,
+      "amAvg": 711692,
+      "pmAvg": 892792
+    },
+    {
+      "d": "T6",
+      "am": 46861820,
+      "pm": 86761801,
+      "amAvg": 794268,
+      "pmAvg": 885324
+    },
+    {
+      "d": "T7",
+      "am": 35888400,
+      "pm": 128767450,
+      "amAvg": 763583,
+      "pmAvg": 919768
+    },
+    {
+      "d": "CN",
+      "am": 44394490,
+      "pm": 115825140,
+      "amAvg": 739908,
+      "pmAvg": 912009
+    }
+  ],
+  "heatmap": {
+    "hours": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "dows": [
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "CN"
+    ],
+    "cells": {
+      "0": {
+        "11": 12,
+        "12": 18,
+        "13": 5,
+        "14": 1,
+        "16": 3,
+        "17": 5,
+        "18": 8,
+        "19": 15,
+        "20": 15,
+        "21": 6
+      },
+      "1": {
+        "11": 20,
+        "12": 33,
+        "13": 9,
+        "14": 7,
+        "15": 3,
+        "16": 4,
+        "17": 11,
+        "18": 35,
+        "19": 35,
+        "20": 11,
+        "21": 11
+      },
+      "2": {
+        "11": 23,
+        "12": 29,
+        "13": 9,
+        "14": 6,
+        "15": 7,
+        "16": 2,
+        "17": 8,
+        "18": 29,
+        "19": 45,
+        "20": 21,
+        "21": 5
+      },
+      "3": {
+        "11": 17,
+        "12": 29,
+        "13": 3,
+        "14": 2,
+        "15": 3,
+        "16": 3,
+        "17": 10,
+        "18": 20,
+        "19": 25,
+        "20": 13,
+        "21": 5
+      },
+      "4": {
+        "11": 17,
+        "12": 30,
+        "13": 7,
+        "15": 5,
+        "16": 2,
+        "17": 6,
+        "18": 22,
+        "19": 29,
+        "20": 26,
+        "21": 6
+      },
+      "5": {
+        "11": 14,
+        "12": 20,
+        "13": 9,
+        "14": 4,
+        "15": 6,
+        "16": 11,
+        "17": 17,
+        "18": 27,
+        "19": 40,
+        "20": 24,
+        "21": 13
+      },
+      "6": {
+        "11": 15,
+        "12": 22,
+        "13": 14,
+        "14": 7,
+        "15": 5,
+        "16": 8,
+        "17": 13,
+        "18": 30,
+        "19": 41,
+        "20": 21,
+        "21": 7
+      }
+    }
+  },
+  "segments": [
+    {
+      "label": "Sáng trong tuần",
+      "bg": "#EAF0FF",
+      "tc": "#1A4080",
+      "revDisplay": "218.9M",
+      "bills": 284,
+      "guests": 697,
+      "avgBill": 770684,
+      "avgPerGuest": 314023,
+      "note": "Giảm nhẹ -4.2% so T8, khung tương đối ổn định nhất tháng này."
+    },
+    {
+      "label": "Sáng cuối tuần",
+      "bg": "#E0F5EF",
+      "tc": "#1A6B5A",
+      "revDisplay": "80.3M",
+      "bills": 107,
+      "guests": 244,
+      "avgBill": 750307,
+      "avgPerGuest": 329028,
+      "note": "Giảm mạnh -19.4% — khung nhỏ nhất và biến động nhiều nhất."
+    },
+    {
+      "label": "Tối trong tuần",
+      "bg": "#FDF0E0",
+      "tc": "#C8620A",
+      "revDisplay": "428.8M",
+      "bills": 464,
+      "guests": 1037,
+      "avgBill": 924147,
+      "avgPerGuest": 413504,
+      "note": "Giảm -6.8%, tháng giảm thứ 3 liên tiếp (T7→T8→T9) dù tốc độ chậm lại."
+    },
+    {
+      "label": "Tối cuối tuần",
+      "bg": "#FAEAEC",
+      "tc": "#A03040",
+      "revDisplay": "244.6M",
+      "bills": 267,
+      "guests": 616,
+      "avgBill": 916077,
+      "avgPerGuest": 397066,
+      "note": "Giảm mạnh nhất -27.8%, đảo ngược gần hết mức tăng +34.1% của T8."
+    }
+  ],
+  "bestSellers": [
+    {
+      "n": "Cà Mau Crab Pasta/ Mỳ Ý Cua Cà Mau",
+      "q": 196,
+      "r": 68600000
+    },
+    {
+      "n": "BEPBO Signature Beef Tagliatelle/ Mì Bò Sate",
+      "q": 398,
+      "r": 59700000
+    },
+    {
+      "n": "BEPBO Bò Xèo",
+      "q": 360,
+      "r": 54000000
+    },
+    {
+      "n": "Thăn Ngoại (Striploin) Aukobee 200gr",
+      "q": 129,
+      "r": 45150000
+    },
+    {
+      "n": "Thăn Ngoại (Striploin) Aukobee 300gr",
+      "q": 88,
+      "r": 42240000
+    },
+    {
+      "n": "Lõi Vai (Top Blade) Aukobee 300gr",
+      "q": 77,
+      "r": 33110000
+    },
+    {
+      "n": "Fuji Steak 200gr",
+      "q": 67,
+      "r": 30150000
+    },
+    {
+      "n": "Tacos Set/Tacos 3 vị",
+      "q": 157,
+      "r": 28260000
+    },
+    {
+      "n": "Pan-Fried Prawn Salad/Salad Tôm",
+      "q": 226,
+      "r": 28250000
+    },
+    {
+      "n": "Lõi Vai (Top Blade) Aukobee 200gr",
+      "q": 90,
+      "r": 28080000
+    },
+    {
+      "n": "Seafood Rigatoni in Tom Yum Sauce/ Mì Ống Hải Sản Xốt Tomyum",
+      "q": 102,
+      "r": 24480000
+    },
+    {
+      "n": "Spaghetti with Grilled Chicken & Beurre Blanc Sauce/ Mỳ Gà Xốt Kem Chanh",
+      "q": 111,
+      "r": 20535000
+    },
+    {
+      "n": "Set Lunch 2",
+      "q": 93,
+      "r": 20460000
+    },
+    {
+      "n": "Thăn Ngoại (Striploin) Úc 300gr",
+      "q": 50,
+      "r": 19230000
+    },
+    {
+      "n": "Set Lunch 3",
+      "q": 87,
+      "r": 19140000
+    }
+  ],
+  "worstSellersNote": "Các món dưới 10 lần gọi trong tháng — cân nhắc xem lại thực đơn",
+  "worstSellers": [
+    {
+      "n": "Montes Classic Series Sauvignon Blanc Curico Valley, Chile",
+      "q": 1,
+      "r": 1000000
+    },
+    {
+      "n": "Masia La Sala Blanco Xarel-lo Macabeo, Chardonnay, Spain",
+      "q": 1,
+      "r": 750000
+    },
+    {
+      "n": "De Bortoli Vivo Shiraz Shiraz, Riverena, Australia",
+      "q": 1,
+      "r": 160000
+    },
+    {
+      "n": "Món Custom",
+      "q": 2,
+      "r": 1800000
+    },
+    {
+      "n": "De Bortoli Vivo Shiraz, Shiraz, Riverena, Australia",
+      "q": 2,
+      "r": 320000
+    },
+    {
+      "n": "Deakin Estate Artisan's Blend Chardonnay Pinot Grigio, Australia",
+      "q": 2,
+      "r": 300000
+    },
+    {
+      "n": "Cơm Trắng Thêm",
+      "q": 2,
+      "r": 30000
+    },
+    {
+      "n": "De Bortoli Vivo Cabernet Sauvignon, Cabernet Sauvignon, Riverena, Australia",
+      "q": 2,
+      "r": 360000
+    },
+    {
+      "n": "333 Beer",
+      "q": 3,
+      "r": 135000
+    },
+    {
+      "n": "Soda Mâm Xôi/ Very Berry",
+      "q": 4,
+      "r": 320000
+    }
+  ],
+  "segMenu": {
+    "Sáng trong tuần": [
+      {
+        "n": "Set Lunch 2",
+        "q": 93,
+        "r": 20460000
+      },
+      {
+        "n": "BEPBO Bò Xèo",
+        "q": 136,
+        "r": 20400000
+      },
+      {
+        "n": "Set Lunch 3",
+        "q": 87,
+        "r": 19140000
+      },
+      {
+        "n": "Cà Mau Crab Pasta/ Mỳ Ý Cua Cà Mau",
+        "q": 34,
+        "r": 11900000
+      },
+      {
+        "n": "BEPBO Signature Beef Tagliatelle/ Mì Bò Sate",
+        "q": 70,
+        "r": 10500000
+      },
+      {
+        "n": "Thăn Ngoại (Striploin) Aukobee 300gr",
+        "q": 15,
+        "r": 7200000
+      },
+      {
+        "n": "Set Lunch 1",
+        "q": 32,
+        "r": 6080000
+      },
+      {
+        "n": "Pan-Fried Prawn Salad/Salad Tôm",
+        "q": 44,
+        "r": 5500000
+      }
+    ],
+    "Sáng cuối tuần": [
+      {
+        "n": "BEPBO Bò Xèo",
+        "q": 52,
+        "r": 7800000
+      },
+      {
+        "n": "BEPBO Signature Beef Tagliatelle/ Mì Bò Sate",
+        "q": 45,
+        "r": 6750000
+      },
+      {
+        "n": "Lõi Vai (Top Blade) Aukobee 300gr",
+        "q": 12,
+        "r": 5160000
+      },
+      {
+        "n": "Cà Mau Crab Pasta/ Mỳ Ý Cua Cà Mau",
+        "q": 11,
+        "r": 3850000
+      },
+      {
+        "n": "Fuji Steak 200gr",
+        "q": 8,
+        "r": 3600000
+      },
+      {
+        "n": "Thăn Ngoại (Striploin) Aukobee 200gr",
+        "q": 9,
+        "r": 3150000
+      },
+      {
+        "n": "Pan-Fried Prawn Salad/Salad Tôm",
+        "q": 23,
+        "r": 2875000
+      },
+      {
+        "n": "Lõi Vai (Top Blade) Aukobee 200gr",
+        "q": 8,
+        "r": 2560000
+      }
+    ],
+    "Tối trong tuần": [
+      {
+        "n": "Cà Mau Crab Pasta/ Mỳ Ý Cua Cà Mau",
+        "q": 99,
+        "r": 34650000
+      },
+      {
+        "n": "BEPBO Signature Beef Tagliatelle/ Mì Bò Sate",
+        "q": 174,
+        "r": 26100000
+      },
+      {
+        "n": "Thăn Ngoại (Striploin) Aukobee 300gr",
+        "q": 45,
+        "r": 21600000
+      },
+      {
+        "n": "Thăn Ngoại (Striploin) Aukobee 200gr",
+        "q": 56,
+        "r": 19600000
+      },
+      {
+        "n": "BEPBO Bò Xèo",
+        "q": 113,
+        "r": 16950000
+      },
+      {
+        "n": "Lõi Vai (Top Blade) Aukobee 300gr",
+        "q": 36,
+        "r": 15480000
+      },
+      {
+        "n": "Fuji Steak 200gr",
+        "q": 30,
+        "r": 13500000
+      },
+      {
+        "n": "Lõi Vai (Top Blade) Aukobee 200gr",
+        "q": 42,
+        "r": 13440000
+      }
+    ],
+    "Tối cuối tuần": [
+      {
+        "n": "Cà Mau Crab Pasta/ Mỳ Ý Cua Cà Mau",
+        "q": 52,
+        "r": 18200000
+      },
+      {
+        "n": "Thăn Ngoại (Striploin) Aukobee 200gr",
+        "q": 49,
+        "r": 17150000
+      },
+      {
+        "n": "BEPBO Signature Beef Tagliatelle/ Mì Bò Sate",
+        "q": 105,
+        "r": 15750000
+      },
+      {
+        "n": "Thăn Ngoại (Striploin) Aukobee 300gr",
+        "q": 26,
+        "r": 12480000
+      },
+      {
+        "n": "Tacos Set/Tacos 3 vị",
+        "q": 53,
+        "r": 9540000
+      },
+      {
+        "n": "BEPBO Bò Xèo",
+        "q": 58,
+        "r": 8700000
+      },
+      {
+        "n": "Lõi Vai (Top Blade) Aukobee 300gr",
+        "q": 18,
+        "r": 7740000
+      },
+      {
+        "n": "Pan-Fried Prawn Salad/Salad Tôm",
+        "q": 59,
+        "r": 7375000
+      }
+    ]
+  },
+  "voucher": {
+    "desc": "506 lượt dùng · 45.1% hóa đơn có voucher",
+    "bars": [
+      {
+        "name": "VÉ XE 15K",
+        "count": 404,
+        "pct": 100.0
+      },
+      {
+        "name": "VÉ XE 30K",
+        "count": 82,
+        "pct": 20.3
+      },
+      {
+        "name": "VÉ XE 45K",
+        "count": 12,
+        "pct": 3.0
+      },
+      {
+        "name": "VÉ XE 60K",
+        "count": 6,
+        "pct": 1.5
+      },
+      {
+        "name": "VÉ XE 90K",
+        "count": 1,
+        "pct": 0.2
+      },
+      {
+        "name": "VÉ XE 75K",
+        "count": 1,
+        "pct": 0.2
+      }
+    ],
+    "insightHtml": "Tỷ lệ dùng voucher tăng lên <strong>45.1%</strong> (T8: 41.6%) dù tổng hóa đơn giảm — tỷ trọng khách đến bằng xe cá nhân/dùng ưu đãi tăng tương đối khi tổng lượng khách giảm."
+  },
+  "mom": {
+    "title": "So sánh tháng 8 và tháng 9",
+    "rows": [
+      {
+        "label": "Tổng doanh thu",
+        "prev": "1.13 tỷ",
+        "curr": "972.6M",
+        "delta": "-13.7%",
+        "up": false
+      },
+      {
+        "label": "Số hóa đơn",
+        "prev": "1,289",
+        "curr": "1,122",
+        "delta": "-167",
+        "up": false
+      },
+      {
+        "label": "Trung bình hóa đơn",
+        "prev": "874K",
+        "curr": "867K",
+        "delta": "-7K",
+        "up": false
+      },
+      {
+        "label": "Lượt khách",
+        "prev": "3,131",
+        "curr": "2,594",
+        "delta": "-537",
+        "up": false
+      },
+      {
+        "label": "Chi tiêu / khách",
+        "prev": "360K",
+        "curr": "375K",
+        "delta": "+15K",
+        "up": true
+      },
+      {
+        "label": "Tối cuối tuần",
+        "prev": "339.0M",
+        "curr": "244.6M",
+        "delta": "-27.8%",
+        "up": false
+      },
+      {
+        "label": "Tối trong tuần",
+        "prev": "460.0M",
+        "curr": "428.8M",
+        "delta": "-6.8%",
+        "up": false
+      },
+      {
+        "label": "Món bán chạy #1",
+        "prev": "Crab Pasta 91.0M",
+        "curr": "Crab Pasta 68.6M",
+        "delta": "",
+        "up": null
+      }
+    ]
+  },
+  "specialDay": null,
+  "menuInsights": [
+    {
+      "type": "amber",
+      "label": "PHÂN TÍCH THỰC ĐƠN",
+      "title": "Crab Pasta vẫn #1 nhưng giảm theo đà chung của tháng",
+      "bullets": [
+        "Cà Mau Crab Pasta giảm còn 68.6M (-24.6% về lượng gọi so T8) — giảm nhanh hơn mức giảm lượt khách chung (-17.1%), có thể do khách nhóm nhỏ/ít dịp đặc biệt hơn.",
+        "Thứ tự top 5 không đổi so với T8 — không có dấu hiệu dịch chuyển khẩu vị, biến động chủ yếu đến từ lượng khách giảm."
+      ]
+    },
+    {
+      "type": "rose",
+      "label": "CẢNH BÁO THỰC ĐƠN",
+      "title": "Rượu vang lẻ chai tiếp tục là nhóm bán chậm nhất, tháng thứ 2 liên tiếp",
+      "bullets": [
+        "6 trong 10 món bán chậm nhất vẫn là rượu vang lẻ chai (Chile, Spain, Australia) — lặp lại chính xác pattern của T8.",
+        "Đã 2 tháng liên tiếp cảnh báo cùng một vấn đề — nên hành động cụ thể (giảm SKU, chuyển bán theo ly) thay vì tiếp tục theo dõi."
+      ]
+    }
+  ],
+  "customerCallouts": [
+    {
+      "label": "Suy giảm trên diện rộng",
+      "value": "4/4 khung",
+      "bg": "var(--rose)",
+      "desc": "Cả 4 khung thời gian đều giảm doanh thu so với T8 — khác với T8 chỉ lệch giữa các khung."
+    },
+    {
+      "label": "Tối cuối tuần đảo chiều mạnh",
+      "value": "-27.8%",
+      "bg": "var(--rose)",
+      "desc": "Trả lại gần hết mức tăng +34.1% của T8 — khung biến động nhất 2 tháng qua."
+    },
+    {
+      "label": "Chi tiêu/khách cải thiện",
+      "value": "375K",
+      "bg": "var(--teal)",
+      "desc": "Tăng từ 360K (T8) dù tổng lượt khách giảm — khách còn lại chi tiêu nhiều hơn."
+    },
+    {
+      "label": "Tỷ lệ dùng voucher tăng",
+      "value": "45.2%",
+      "bg": "var(--blue)",
+      "desc": "Tăng từ 41.6% (T8) — khách dùng ưu đãi xe chiếm tỷ trọng cao hơn trong tổng lượng khách đã giảm."
+    }
+  ],
+  "custProfiles": [
+    {
+      "seg": "Sáng trong tuần",
+      "bg": "#EAF0FF",
+      "tc": "#1A4080",
+      "icon": "☕",
+      "insights": [
+        "Giảm nhẹ nhất trong 4 khung (-4.2%) — tương đối ổn định.",
+        "Vẫn chủ yếu khách văn phòng dùng SET LUNCH, ít biến động theo mùa."
+      ]
+    },
+    {
+      "seg": "Sáng cuối tuần",
+      "bg": "#E0F5EF",
+      "tc": "#1A6B5A",
+      "icon": "🌿",
+      "insights": [
+        "Giảm mạnh nhất về tỷ lệ (-19.4%) dù quy mô nhỏ nhất.",
+        "Khung dễ biến động nhất — cần theo dõi xem có yếu tố mùa vụ hay không."
+      ]
+    },
+    {
+      "seg": "Tối trong tuần",
+      "bg": "#FDF0E0",
+      "tc": "#C8620A",
+      "icon": "🍽️",
+      "insights": [
+        "Giảm tháng thứ 3 liên tiếp (T7→T8→T9) nhưng tốc độ giảm đang chậm lại (-10.4%→-6.8%).",
+        "Vẫn là khung doanh thu lớn nhất, cần theo dõi liệu đã chạm đáy."
+      ]
+    },
+    {
+      "seg": "Tối cuối tuần",
+      "bg": "#FAEAEC",
+      "tc": "#A03040",
+      "icon": "✨",
+      "insights": [
+        "Biến động mạnh nhất 2 tháng qua: +34.1% rồi -27.8% — thiếu ổn định.",
+        "TB hóa đơn vẫn cao nhất (916K) — vấn đề là lượng khách, không phải giá trị đơn."
+      ]
+    }
+  ],
+  "growthMatrix": [
+    {
+      "type": "teal",
+      "icon": "🚀",
+      "label": "LÀM NGAY",
+      "title": "Tác động cao, dễ thực hiện",
+      "bullets": [
+        "Tìm hiểu nguyên nhân cụ thể khiến lượng khách giảm trên diện rộng (4/4 khung) — khảo sát nhanh khách hàng hoặc đối chiếu với hoạt động marketing/đối thủ trong tháng.",
+        "Tận dụng xu hướng chi tiêu/khách tăng (375K, +4.1%) — đẩy mạnh upsell cho nhóm khách hiện có thay vì chỉ tập trung thu hút khách mới."
+      ]
+    },
+    {
+      "type": "amber",
+      "icon": "📈",
+      "label": "ĐẶT CƯỢC TĂNG TRƯỞNG",
+      "title": "Cần đầu tư, tiềm năng lớn",
+      "bullets": [
+        "Xây chương trình ổn định hóa Tối cuối tuần — khung biến động mạnh nhất 2 tháng liên tiếp (+34.1% rồi -27.8%) cần một mô hình bền vững hơn là phụ thuộc yếu tố thời vụ.",
+        "Xử lý dứt điểm danh mục rượu vang lẻ chai — đã cảnh báo 2 tháng liên tiếp, nên hành động cụ thể (giảm SKU/chuyển bán theo ly) ngay trong T10."
+      ]
+    },
+    {
+      "type": "blue",
+      "icon": "🔧",
+      "label": "CHỈNH SỬA",
+      "title": "Tác động nhỏ, dễ làm",
+      "bullets": [
+        "Rà soát lại hiệu quả voucher xe khi tỷ trọng sử dụng tăng (45.2%) trong bối cảnh tổng khách giảm — xác định có đang phụ thuộc quá nhiều vào kênh này không.",
+        "Theo dõi sát khung Tối trong tuần — đã giảm 3 tháng liên tiếp dù tốc độ chậm lại, cần xác nhận đã chạm đáy trước khi đầu tư thêm."
+      ]
+    },
+    {
+      "type": "rose",
+      "icon": "⚠️",
+      "label": "THEO DÕI",
+      "title": "Quan sát trước khi hành động",
+      "bullets": [
+        "Theo dõi liệu suy giảm diện rộng tháng này là yếu tố mùa vụ (sau cao điểm T8) hay xu hướng dài hạn cần can thiệp.",
+        "Theo dõi Sáng cuối tuần — khung nhỏ nhưng giảm tỷ lệ mạnh nhất, cần thêm 1 tháng dữ liệu để xác nhận xu hướng."
+      ]
+    }
+  ],
+  "upsell": [
+    {
+      "seg": "Sáng trong tuần",
+      "clr": "#1A4080",
+      "bg": "#EAF0FF",
+      "icon": "☕",
+      "tips": [
+        "<strong>Duy trì ổn định:</strong> khung ít biến động nhất, tiếp tục mô hình hiện tại.",
+        "<strong>Combo đồ uống:</strong> bán kèm cà phê/trà cho khách văn phòng."
+      ]
+    },
+    {
+      "seg": "Sáng cuối tuần",
+      "clr": "#1A6B5A",
+      "bg": "#E0F5EF",
+      "icon": "🌿",
+      "tips": [
+        "<strong>Khảo sát nguyên nhân giảm:</strong> tìm hiểu vì sao khung này giảm mạnh nhất trước khi đầu tư thêm.",
+        "<strong>Gói brunch:</strong> thử nghiệm ưu đãi có thời hạn để kéo lại lượng khách."
+      ]
+    },
+    {
+      "seg": "Tối trong tuần",
+      "clr": "#C8620A",
+      "bg": "#FDF0E0",
+      "icon": "🍽️",
+      "tips": [
+        "<strong>Xác nhận đáy:</strong> theo dõi T10 trước khi can thiệp mạnh — tốc độ giảm đã chậm lại.",
+        "<strong>Rượu vang theo ly:</strong> thay thế chai lẻ bán chậm, áp dụng ngay."
+      ]
+    },
+    {
+      "seg": "Tối cuối tuần",
+      "clr": "#A03040",
+      "bg": "#FAEAEC",
+      "icon": "✨",
+      "tips": [
+        "<strong>Ổn định hóa:</strong> xây mô hình đặt bàn/sự kiện định kỳ thay vì phụ thuộc biến động tự nhiên.",
+        "<strong>Giữ khách cao cấp:</strong> TB hóa đơn vẫn cao nhất (916K) — ưu tiên giữ trải nghiệm chất lượng."
+      ]
+    }
+  ],
+  "simulator": [
+    {
+      "label": "Khôi phục Tối cuối tuần về mức T8",
+      "value": "94.4M/tháng",
+      "desc": "Nếu khung Tối cuối tuần phục hồi từ 244.6M về mức 339.0M của T8."
+    },
+    {
+      "label": "Khôi phục lượng khách về mức T8",
+      "value": "537 khách",
+      "desc": "Nếu lượng khách quay lại mức 3.131 của T8 với chi tiêu/khách hiện tại (375K)."
+    },
+    {
+      "label": "+50K TB hóa đơn toàn bộ",
+      "value": "56.1M/tháng",
+      "desc": "Nếu tăng trung bình hóa đơn thêm 50K trên toàn bộ 1.122 hóa đơn."
+    },
+    {
+      "label": "Giảm 50% SKU vang lẻ chậm",
+      "value": "Tối ưu tồn kho",
+      "desc": "Giải phóng vốn tồn kho từ các chai rượu bán 1-2 lần/tháng, tháng thứ 2 liên tiếp được ghi nhận."
+    }
+  ]
+}
